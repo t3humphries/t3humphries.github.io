@@ -5,6 +5,8 @@ sitemap: false
 permalink: /recruitment/
 ---
 
+### Join my Group!
+
 I am looking to recruit multiple PhD students at the School of Computer Science, University of Sydney, Australia. 
 
 The research focus is on creating deployable privacy-preserving systems for AI and data science, covering areas such as differential privacy and secure computation. There are opportunities to work on a wide range of projects related to privacy. An example project area of interest is privacy-preserving evolutionary algorithms.  
