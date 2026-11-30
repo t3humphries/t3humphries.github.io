@@ -14,6 +14,7 @@ To learn more about my research, check out my [publications page](/publications)
 I am currently a Lecturer in the School of Computer Science at the University of Sydney. Previously, I completed my PhD and Master's degree at the University of Waterloo, where I worked with [Florian Kerschbaum](https://cs.uwaterloo.ca/~fkerschb) in the [Cryptography, Security, and Privacy (CrySP) Lab](https://crysp.uwaterloo.ca). I have also interned at Microsoft Research with the Azure Research Security and Privacy group in Cambridge and the Algorithms Group in Redmond.
 
 
+** I am currently recruiting PhD students to work with me at the University of Sydney! See details [here](/recruitment).**
 
 
 <!-- <div class="container">
