@@ -9,7 +9,7 @@ permalink: /recruitment/
 
 I am looking to recruit multiple PhD students at the School of Computer Science, University of Sydney, Australia. 
 
-The research focus is on creating deployable privacy-preserving systems for AI and data science, covering areas such as differential privacy and secure computation. There are opportunities to work on a wide range of projects related to privacy. Example project areas of interest are [DP Cryptography](https://cacm.acm.org/research/dp-cryptography/) or privacy-preserving evolutionary algorithms (such as [private evolution](https://zinanlin.me/private-evolution-papers/)).
+The research focus is on creating deployable privacy-preserving systems for AI and data science, covering areas such as differential privacy (DP) and secure computation. There are opportunities to work on a wide range of projects related to privacy. Example project areas of interest are [DP cryptography](https://cacm.acm.org/research/dp-cryptography/) or privacy-preserving evolutionary algorithms (such as [private evolution](https://zinanlin.me/private-evolution-papers/)).
 
 **These PhD positions include:** 
 
