@@ -9,7 +9,7 @@ permalink: /recruitment/
 
 I am looking to recruit multiple PhD students at the School of Computer Science, University of Sydney, Australia. 
 
-The research focus is on creating deployable privacy-preserving systems for AI and data science, covering areas such as differential privacy and secure computation. There are opportunities to work on a wide range of projects related to privacy. An example project area of interest is privacy-preserving evolutionary algorithms.  
+The research focus is on creating deployable privacy-preserving systems for AI and data science, covering areas such as differential privacy and secure computation. There are opportunities to work on a wide range of projects related to privacy. Examples of more specific project areas of interest are privacy-preserving evolutionary algorithms (such as [private evolution](https://zinanlin.me/private-evolution-papers/) or [DP Cryptography](https://cacm.acm.org/research/dp-cryptography/)).
 
 **These PhD positions include:** 
 
@@ -32,6 +32,7 @@ Both domestic and international applicants are eligible for these scholarships a
  I welcome applications from candidates from all backgrounds. The University of Sydney is committed to creating a University community that thrives through diversity and reflects the wider community that we serve. We especially encourage women and underrepresented minorities to apply.  
 
 **How to apply**
+
 Please fill out [this application form](https://dash.palform.app/fill/org_0SD09GB228DFD/form_0SD0B6E59Y25V?f=fat_0SD0CD44682GT#ak=3101499817F7FBBA63CA7DC6234852EC3D7F9AF67663596AB0266BB29A4C24FF)
 
 While the form is the preferred method, if you have trouble accessing palform.app in your location or are not comfortable with that platform, please email your application instead. Send your CV and transcript along with a brief introduction of your background and interests to t.humphries@sydney.edu.au with the subject "PhD Position - form = nope".
