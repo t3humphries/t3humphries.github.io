@@ -1,8 +1,8 @@
 ---
-title: "Recruitment"
+title: "Joining"
 layout: gridlay
 sitemap: false
-permalink: /recruitment/
+permalink: /join/
 ---
 
 ### Join my Group!
@@ -44,7 +44,7 @@ I will review the applications starting on 15 December 2026, though later applic
 **Doing a PhD at the University of Sydney**
 
 The formal university information is available [here](https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html). 
-Some things to note: The PhD duration is 3–3.5 years, as per the Australian system, and involves no coursework. There are also no teaching requirements. However, the timeline is still tight, so prior research experience is essential. 
+Some things to note: The PhD duration is 3.5 years, as per the Australian system, and involves no coursework. There are also no teaching requirements. However, the timeline is still tight, so prior research experience is essential. 
 
 The school is ranked “well above world standard” in the most recent ERA (Excellence in Research for Australia) assessment (2018). The University of Sydney is recognized as one of the top research and teaching universities in the world (ranked 28th in QS World University Rankings 2027). 
 
